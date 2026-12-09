@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portofolio Andi Pratama - Proyek</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -19,6 +20,8 @@
           <li><a href="kalkulator.html">Kalkulator</a></li>
         </ul>
       </nav>
+      <button type="button" id="tombol-tema" class="tombol-
+tema">Mode Gelap</button>                           
     </div>
   </header>
 
@@ -28,25 +31,31 @@
         <h2>Proyek Saya</h2>
         <p>Kumpulan hasil belajar saya di Kelas Industri UBIG.</p>
         
-        <div class="daftar-kartu">
-          <article class="kartu">
-            <h3>Halaman Profil Pertama</h3>
-            <img src="img/hasil.png" alt="Tangkapan layar proyek 1">
-            <p>Halaman web pertama saya masih sangat simple , berisi perkenalan, foto, hobi, cita-cita, keahlian, dan kontak. Dibuat dengan HTML dasar di Minggu 01.</p>
-          </article>
+      <div class="filter">
+  <button type="button" class="tombol-filter aktif" id="filter-semua">
+    Semua
+  </button>
 
-          <article class="kartu">
-            <h3>Form Kontak</h3>
-            <img src="img/komtak.png" alt="Tangkapan layar proyek 2">
-            <p>Form untuk menghubungi saya. Setiap isian memiliki label dan wajib diisi, sehingga browser menolak form yang masih kosong.</p>
-          </article>
+  <button type="button" class="tombol-filter" id="filter-html">
+    HTML
+  </button>
 
-          <article class="kartu">
-            <h3>Tabel Jadwal Belajar</h3>
-            <img src="img/tabeljadwal.png" alt="Tangkapan layar proyek 3">
-            <p>Tabel berisi jadwal belajar mandiri saya setiap minggu, disusun dengan thead dan tbody.</p>
-          </article>
-        </div>
+  <button type="button" class="tombol-filter" id="filter-css">
+    CSS
+  </button>
+
+  <button type="button" class="tombol-filter" id="filter-javascript">
+    JavaScript
+  </button>
+</div>
+
+<p id="jumlah-proyek"></p>
+
+<div class="daftar-kartu" id="daftar-proyek"></div>
+
+<p id="jumlah-proyek"></p>
+
+<div id="daftar-proyek"></div>
       </section>
     </div>
   </main>

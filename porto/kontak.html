@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portofolio Andi Pratama - Kontak</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -19,6 +20,8 @@
           <li><a href="kalkulator.html">Kalkulator</a></li>
         </ul>
       </nav>
+      <button type="button" id="tombol-tema" class="tombol-
+tema">Mode Gelap</button>
     </div>
   </header>
 
@@ -52,7 +55,9 @@
           </p>
           <p>
             <label for="pesan">Pesan</label><br>
-            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis Yang Ingin Anda Sampaikan" required></textarea>
+            <textarea id="pesan" name="pesan" rows="5" cols="40" maxlength="300"
+placeholder="Tulis pesanmu di sini" required></textarea><br>
+<span id="hitung-karakter" class="keterangan">0/300 karakter</span>
           </p>
           <button type="submit">Kirim Pesan</button>
         </form>
